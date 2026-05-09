@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://tlou05vsatp1"]
+
+[ext_resource type="Script" path="res://Scenes/Game/Entities/Projectiles/basic/basic.gd" id="1_cr85m"]
+[ext_resource type="Texture2D" path="res://Scenes/Game/Entities/Projectiles/basic/Projectile01.png" id="1_gs50v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cr85m"]
+radius = 8.0
+
+[node name="Basic" type="Area2D" unique_id=1366538525]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_cr85m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1975236407]
+shape = SubResource("CircleShape2D_cr85m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1454493217]
+position = Vector2(-2.3841858e-07, -4.7683716e-07)
+scale = Vector2(0.49999997, 0.49999997)
+texture = ExtResource("1_gs50v")

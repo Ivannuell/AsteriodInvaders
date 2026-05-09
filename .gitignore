@@ -1,17 +1,46 @@
-# Godot 4+ specific ignores
-.godot/
-.nomedia
-
-# Godot-specific ignores
+# Godot 4+ specific
 .import/
+.godot/
+
+# Imported resources (auto-generated)
+*.import
+
+# Exported binaries / builds
 export.cfg
-export_credentials.cfg
-*.tmp
+export_presets.cfg
 
-# Imported translations (automatically generated from CSV files)
-*.translation
-
-# Mono-specific ignores
+# Mono / C# (if using Godot with .NET)
 .mono/
 data_*/
-mono_crash.*.json
+*.csproj
+*.sln
+
+# Editor-specific files
+.editor/
+*.translation
+
+# OS-specific junk
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Godot crash logs
+godot.log
